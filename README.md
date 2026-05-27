@@ -1,7 +1,7 @@
 # fcc-projects
 This is a repository of the certification projects from freeCodeCamp that I have done.
 
-### Python Certification Projects
+## Python Certification Projects
 Here are the projects that I have done for the Python Certification in freeCodeCamp.
 
 #### User Configuration Manager
