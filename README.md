@@ -6,3 +6,6 @@ Here are the projects that I have done for the Python Certification in freeCodeC
 
 #### User Configuration Manager
 This program simulates a user configuration manager that allows users to add, update, and delete settings (which are defined in a dictionary). This program comes with a test function that contains preset values.
+
+#### Budget App
+FCC describes this program as a "simple budget app that tracks spending in different categories and can show the relative spending percentage on a graph." This program contains a Category object class containing a name and a ledger with methods for managing funds. There is also a function for creating a spending chart, which takes in a list of Category objects and returns a chart displaying percentages spent by category.
