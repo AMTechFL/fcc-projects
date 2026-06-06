@@ -12,3 +12,6 @@ FCC describes this program as a "simple budget app that tracks spending in diffe
 
 #### Polygon Area Calculator
 This program contains a Rectangle class containing width and height and contains methods for getting and displaying information about the rectangle. There is also a Square subclass which inherits from the Rectangle class but has identical sides.
+
+#### Hash Table
+This program contains a HashTable class with a nested dictionary created from hashing the key through a simple algorithm by calculating the sum of the ASCII values of each character in the key. The algorithm is simple, but the nested dictionary helps avoid collisions.
