@@ -15,3 +15,6 @@ This program contains a Rectangle class containing width and height and contains
 
 #### Hash Table
 This program contains a HashTable class with a nested dictionary created from hashing the key through a simple algorithm by calculating the sum of the ASCII values of each character in the key. The algorithm is simple, but the nested dictionary helps avoid collisions.
+
+#### Tower of Hanoi Algorithm
+This program contains a method that utilizes recursion to solve a Tower of Hanoi puzzle with a specified number of disks under rule constraints, such as only being able to move the top-most disks, one disk at a time, and being unable to place larger disks on smaller ones.
