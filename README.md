@@ -9,3 +9,6 @@ This program simulates a user configuration manager that allows users to add, up
 
 #### Budget App
 FCC describes this program as a "simple budget app that tracks spending in different categories and can show the relative spending percentage on a graph." This program contains a Category object class containing a name and a ledger with methods for managing funds. There is also a function for creating a spending chart, which takes in a list of Category objects and returns a chart displaying percentages spent by category.
+
+#### Polygon Area Calculator
+This program contains a Rectangle class containing width and height and contains methods for getting and displaying information about the rectangle. There is also a Square subclass which inherits from the Rectangle class but has identical sides.
