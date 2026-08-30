@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Playing Cards</title>
+  <style>
+    body{
+      background-color: #DDD;
+      color: #F00;
+    }
+    #playing-cards{
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .card{
+      background-color: #FCC;
+      width: 300px;
+      height: 400px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .left{
+      align-self: flex-start;
+    }
+    .middle{
+      display: flex;
+      align-self: center;
+      flex-direction: column;
+    }
+    .right{
+      align-self: flex-end;
+      transform: rotate(180deg);
+    }
+    h1{
+      font-size: 100px;
+    }
+    h2{
+      font-size: 50px;
+    }
+  </style>
+</head>
+
+<body>
+  <main id='playing-cards'>
+    <div class='card'>
+      <div class='left'>
+        <h2>6</h2>
+      </div>
+      <div class='middle'>
+        <h1>♥</h1>
+      </div>
+      <div class='right'>
+        <h2>6</h2>
+      </div>
+    </div>
+    <div class='card'>
+      <div class='left'>
+        <h2>9</h2>
+      </div>
+      <div class='middle'>
+        <h1>♥</h1>
+      </div>
+      <div class='right'>
+        <h2>9</h2>
+      </div>
+    </div>
+    <div class='card'>
+      <div class='left'>
+        <h2>A</h2>
+      </div>
+      <div class='middle'>
+        <h1>♦</h1>
+      </div>
+      <div class='right'>
+        <h2>A</h2>
+      </div>
+    </div>
+  </main>
+</body>
+
+</html>

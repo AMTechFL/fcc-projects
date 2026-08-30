@@ -1,6 +1,15 @@
 # fcc-projects
 This is a repository of the certification projects from freeCodeCamp that I have done.
 
+## Responsive Web Design Certification Projects
+Here are the projects that I have done for the Responsive Web Design Certification in freeCodeCamp, written in HTML/CSS.
+
+#### Survey Form
+This is a simple survey containing a form that asks basic questions from the user. (Fill out the form and click Submit for a surprise!!!)
+
+#### Page of Playing Cards
+This is a page containing three simple playing cards formatted using CSS.
+
 ## Python Certification Projects
 Here are the projects that I have done for the Python Certification in freeCodeCamp.
 

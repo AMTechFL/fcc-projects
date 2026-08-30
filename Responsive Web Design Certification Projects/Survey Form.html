@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Amazing Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id='title'>Best Survey Ever</h1>
+    <p id='description'>This is a survey that asks amazing questions from the user.</p>
+    <form id='survey-form' action='https://youtu.be/dQw4w9WgXcQ'>
+      <label id='name-label'>Name:</label>
+      <input id='name' type='text' placeholder='Enter Your Name' required>
+      <label id='email-label'>Email:</label>
+      <input id='email' type='email' placeholder='Enter Your Email' required>
+      <label id='number-label'>Age (Optional):</label>
+      <input id='number' type='number' placeholder='13-169' min='13' max='169'>
+      <select id='dropdown'>
+        <option>(Choose Your Gender (Optional))</option>
+        <option>Male</option>
+        <option>Female</option>
+      </select>
+      <p id='team-label'>Pick Your Team:</p>
+      <input type='radio' id='red' name='team' value='red'>
+      <label for='red'>Red</label>
+      <input type='radio' id='blue' name='team' value='blue'>
+      <label for='blue'>Blue</label>
+      <p id='items-label'>What do you have? (Select all that apply)</p>
+      <input type='checkbox' name='items' id='desktop' value='desktop'>
+      <label for='desktop'>Desktop</label>
+      <input type='checkbox' name='items' id='laptop' value='laptop'>
+      <label for='laptop'>Laptop</label>
+      <input type='checkbox' name='items' id='phone' value='phone'>
+      <label for='phone'>Phone</label>
+      <input type='checkbox' name='items' id='console' value='console'>
+      <label for='console'>Console</label>
+      <textarea placeholder='Anything you wanna tell us?'></textarea>
+      <button id='submit'>Submit</button>
+    </form>
+  </body>
+</html>
